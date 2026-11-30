@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>입체도형 DIY 교구 설명서 | 평면에서 입체로 변신하는 도형 놀이</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">3D DIY</span>
+        <span class="brand-text">입체도형 교구 가이드</span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#overview">교구 소개</a>
+        <a href="#principle">작동 원리</a>
+        <a href="#shapes">6가지 도형</a>
+        <a href="#maker" class="nav-highlight">직접 만들기</a>
+        <a href="#comparison">비교표</a>
+        <a href="#quiz">미니 퀴즈</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="테마 전환">🌙 다크</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">초등 준비 · 유아 기하 학습 · 체험형 DIY</p>
+          <h1>끈을 당기면<br /><span>평면이 입체로</span> 변신해요!</h1>
+          <p class="hero-desc">
+            평평한 종이 전개도의 끈을 살짝 잡아당기면 순식간에 입체도형이 완성되는 신기한 DIY 교구입니다.
+            아이가 직접 만지고 당기며 도형의 구조와 공간 감각을 놀이처럼 익힐 수 있습니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#maker" class="btn btn-primary">✂️ 직접 만들기 실행</a>
+            <a href="#shapes" class="btn btn-secondary">6가지 도형 살펴보기</a>
+            <a href="./입체도형_DIY_교구_설명서.pdf" class="btn btn-secondary" download>PDF 설명서</a>
+            <a href="https://www.youtube.com/shorts/BmUZ8yaFT3I?feature=share" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">원본 쇼츠 ↗</a>
+          </div>
+          <p class="source-note">출처: YouTube Shorts (anyhomepick)</p>
+        </div>
+
+        <div class="hero-showcase" aria-label="대표 도형 변신 미리보기">
+          <div class="showcase-card">
+            <div class="showcase-header">
+              <span class="pill">대표 예시 · 육각뿔</span>
+              <span id="heroStageLabel" class="stage-tag">평면 전개도</span>
+            </div>
+            <div class="showcase-img-wrap">
+              <img id="heroPreviewImg" src="./assets/captures/frame_19.0s.jpg" alt="육각뿔 평면 전개도" />
+            </div>
+            <div class="showcase-controls">
+              <button type="button" class="stage-btn" data-hero-step="0">① 끈 꿰기</button>
+              <button type="button" class="stage-btn active" data-hero-step="1">② 평면 전개도</button>
+              <button type="button" class="stage-btn" data-hero-step="2">③ 입체 완성</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section id="overview" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>1. 교구 소개 및 교육 효과</h2>
+          <p>단순 암기가 아닌 손으로 직접 움직이는 체험을 통해 도형의 원리를 이해합니다.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">📐</div>
+            <h3>평면과 입체의 직관적 연결</h3>
+            <p>말로 설명하기 어려운 2D 전개도와 3D 입체도형의 관계를 눈앞에서 즉시 확인하며 이해합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🖐️</div>
+            <h3>촉각 중심의 능동적 놀이</h3>
+            <p>직접 끈을 잡아당기고 펼치는 반복 활동을 통해 아이가 흥미를 잃지 않고 스스로 탐구합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🧠</div>
+            <h3>공간 감각 및 초등 수학 대비</h3>
+            <p>면, 모서리, 꼭짓점의 구조를 자연스럽게 익혀 초등 도형·전개도 단원의 기초를 탄탄히 다집니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Principle & DIY Checklist -->
+    <section id="principle" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>2. 작동 원리 및 DIY 준비물</h2>
+          <p>두꺼운 색지와 끈만 있으면 집에서도 쉽게 따라 만들 수 있습니다.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">STEP 1</span>
+            <img src="./assets/captures/frame_18.0s.jpg" alt="전개도 구멍에 끈 꿰기" loading="lazy" />
+            <h3>전개도 오리기 &amp; 끈 꿰기</h3>
+            <p>접는 선을 미리 눌러 금을 그어두고, 가장자리 구멍에 끈을 순서대로 꿴 뒤 끝을 매듭짓습니다.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 2</span>
+            <img src="./assets/captures/frame_19.0s.jpg" alt="평면 상태로 펼쳐진 전개도" loading="lazy" />
+            <h3>평면 전개도 관찰하기</h3>
+            <p>밑면을 바닥 도화지에 고정하고 평면 상태에서 면의 모양과 개수를 아이와 함께 세어봅니다.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 3</span>
+            <img src="./assets/captures/frame_20.0s.jpg" alt="끈을 당겨 입체도형 완성" loading="lazy" />
+            <h3>끈을 당겨 입체 변신!</h3>
+            <p>끈을 부드럽게 잡아당기면 모든 옆면이 동시에 일어나면서 순식간에 입체도형이 완성됩니다.</p>
+          </div>
+        </div>
+
+        <div class="diy-panel">
+          <div class="diy-checklist">
+            <h3>🧰 집에서 만드는 DIY 준비물 체크리스트</h3>
+            <p class="muted">준비한 재료를 클릭해서 체크해 보세요.</p>
+            <ul id="checklistItems" class="checklist">
+              <li><label><input type="checkbox" /> 두꺼운 색지 또는 도화지 (200g 이상 권장)</label></li>
+              <li><label><input type="checkbox" /> 가위, 자, 접는 선 긋기용 볼펜(또는 칼등)</label></li>
+              <li><label><input type="checkbox" /> 1공 펀치 또는 송곳 (끈 구멍 뚫기용)</label></li>
+              <li><label><input type="checkbox" /> 털실, 면끈 또는 줄무늬 끈</label></li>
+              <li><label><input type="checkbox" /> 양면테이프 (바닥 도화지 고정용)</label></li>
+            </ul>
+            <p id="checklistProgress" class="progress-text">0 / 5 준비 완료</p>
+          </div>
+          <div class="diy-tips">
+            <h3>💡 제작 및 놀이 팁</h3>
+            <ul>
+              <li><strong>접는 선 미리 누르기:</strong> 자를 대고 접는 선을 미리 꾹 눌러두면 끈을 당길 때 종이가 구겨지지 않고 깔끔하게 접힙니다.</li>
+              <li><strong>PULL 라벨 활용:</strong> 밑면 종이 아래쪽으로 끈 두 가닥을 빼내어 <em>'PULL'</em> 손잡이를 붙이면 아이가 당기는 방향을 쉽게 알 수 있습니다.</li>
+              <li><strong>놀이 질문 던지기:</strong> 당기기 전에 "어떤 모양이 될까?" 먼저 예측해 보고 확인하는 과정을 꼭 넣어보세요.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Shapes Interactive Explorer -->
+    <section id="shapes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>3. 영상 속 6가지 입체도형 탐구</h2>
+          <p>각 도형 카드의 단계 버튼을 눌러 평면에서 입체로 변하는 과정을 직접 확인해 보세요.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="도형 분류 필터">
+          <button type="button" class="filter-btn active" data-filter="all">전체 (6)</button>
+          <button type="button" class="filter-btn" data-filter="pyramid">뿔 도형 (2)</button>
+          <button type="button" class="filter-btn" data-filter="prism">기둥 도형 (3)</button>
+          <button type="button" class="filter-btn" data-filter="solid">회전체 (1)</button>
+        </div>
+
+        <div id="shapesGrid" class="shapes-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive DIY Maker Studio -->
+    <section id="maker" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>4. 직접 만들기 · 3D 당기기 시뮬레이터</h2>
+          <p>도형과 종이 색상을 고른 뒤, 아래 <strong>PULL</strong> 손잡이를 잡아당겨 영상처럼 평면 전개도가 입체로 변하는 모습을 직접 실행해 보세요!</p>
+        </div>
+
+        <div class="maker-layout">
+          <aside class="maker-controls">
+            <div class="maker-group">
+              <h3>① 도형 선택</h3>
+              <div id="makerShapeList" class="maker-shape-list">
+                <button type="button" class="maker-shape-btn active" data-maker-shape="hex-pyramid">육각뿔</button>
+                <button type="button" class="maker-shape-btn" data-maker-shape="hex-prism">육각기둥</button>
+                <button type="button" class="maker-shape-btn" data-maker-shape="rect-prism">직육면체</button>
+                <button type="button" class="maker-shape-btn" data-maker-shape="tetrahedron">삼각뿔</button>
+                <button type="button" class="maker-shape-btn" data-maker-shape="cube">정육면체</button>
+                <button type="button" class="maker-shape-btn" data-maker-shape="cylinder">원기둥</button>
+              </div>
+            </div>
+
+            <div class="maker-group">
+              <h3>② 종이 &amp; 끈 색상 꾸미기</h3>
+              <div class="color-row">
+                <label for="paperColorPicker">종이 색</label>
+                <div class="swatch-list" id="paperSwatches">
+                  <button type="button" class="swatch" data-color="#48bb78" style="background:#48bb78" aria-label="초록"></button>
+                  <button type="button" class="swatch" data-color="#ecc94b" style="background:#ecc94b" aria-label="노랑"></button>
+                  <button type="button" class="swatch" data-color="#a3e635" style="background:#a3e635" aria-label="연두"></button>
+                  <button type="button" class="swatch" data-color="#c4b5fd" style="background:#c4b5fd" aria-label="연보라"></button>
+                  <button type="button" class="swatch" data-color="#d946ef" style="background:#d946ef" aria-label="자주"></button>
+                  <input id="paperColorPicker" type="color" value="#48bb78" title="직접 색상 선택" />
+                </div>
+              </div>
+              <div class="color-row">
+                <label for="stringColorPicker">끈 색</label>
+                <div class="swatch-list" id="stringSwatches">
+                  <button type="button" class="swatch" data-string-color="#f59e0b" style="background:#f59e0b" aria-label="노란 끈"></button>
+                  <button type="button" class="swatch" data-string-color="#f8fafc" style="background:#f8fafc" aria-label="흰 끈"></button>
+                  <button type="button" class="swatch" data-string-color="#e11d48" style="background:#e11d48" aria-label="빨간 끈"></button>
+                  <input id="stringColorPicker" type="color" value="#f59e0b" title="끈 색상 선택" />
+                </div>
+              </div>
+            </div>
+
+            <div class="maker-group">
+              <h3>③ 보기 옵션</h3>
+              <label class="toggle-line"><input id="toggleString" type="checkbox" checked /> 끈 &amp; 구멍 경로 표시</label>
+              <label class="toggle-line"><input id="toggleTranslucent" type="checkbox" /> 반투명 종이 (속 구조 보기)</label>
+              <label class="toggle-line"><input id="toggleLabels" type="checkbox" checked /> 밑면·접는 선 가이드</label>
+            </div>
+
+            <div class="maker-group">
+              <h3>④ 실제 종이로 만들기</h3>
+              <p class="muted">선택한 도형의 평면 전개도를 다운로드해 오려 만들 수 있습니다.</p>
+              <div class="maker-export-btns">
+                <button id="downloadNetBtn" type="button" class="btn btn-secondary">전개도 SVG 저장</button>
+                <button id="printNetBtn" type="button" class="btn btn-ghost">도안 인쇄하기</button>
+              </div>
+            </div>
+          </aside>
+
+          <div class="maker-stage">
+            <div class="stage-topbar">
+              <div>
+                <span id="makerActiveName" class="pill">육각뿔 (Hexagonal Pyramid)</span>
+                <span id="makerFoldBadge" class="fold-badge">평면 상태 0%</span>
+              </div>
+              <div class="stage-top-actions">
+                <span class="drag-hint">🖱️ 화면 드래그: 360° 회전</span>
+                <button id="resetCameraBtn" type="button" class="btn-mini">시점 초기화</button>
+              </div>
+            </div>
+
+            <div class="canvas-wrap">
+              <canvas id="makerCanvas" width="760" height="460"></canvas>
+            </div>
+
+            <div class="pull-controller">
+              <div class="pull-header">
+                <strong>끈 잡아당기기 (PULL)</strong>
+                <span class="muted">손잡이를 오른쪽(또는 아래)으로 당기거나 재생 버튼을 눌러보세요</span>
+              </div>
+              <div class="pull-track-row">
+                <span class="pull-end-label">평면</span>
+                <input id="foldSlider" class="fold-slider" type="range" min="0" max="100" value="0" aria-label="전개도 접힘 비율" />
+                <span class="pull-end-label">입체</span>
+              </div>
+              <div class="pull-action-row">
+                <button id="pullHandleBtn" type="button" class="pull-tag-btn" title="클릭하거나 드래그해서 당기세요">
+                  <span class="pull-cord"></span>
+                  <span class="pull-card">PULL ↕ 드래그 또는 클릭</span>
+                </button>
+                <div class="pull-btns">
+                  <button id="animateFoldBtn" type="button" class="btn btn-primary">▶ 끈 당겨서 변신</button>
+                  <button id="resetFoldBtn" type="button" class="btn btn-secondary">↺ 평면으로 펼치기</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section id="comparison" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>5. 한눈에 보는 6가지 도형 비교표</h2>
+          <p>행을 클릭하면 해당 도형의 상세 화면을 크게 볼 수 있습니다.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>도형 이름</th>
+                <th>분류</th>
+                <th>밑면 모양</th>
+                <th>옆면 모양</th>
+                <th>총 면의 수</th>
+                <th>영상 속 특징</th>
+              </tr>
+            </thead>
+            <tbody id="compareTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mini Quiz -->
+    <section id="quiz" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>6. 아이와 함께 푸는 전개도 퀴즈</h2>
+          <p>끈을 당겼을 때 어떤 입체도형이 완성될지 맞혀보세요!</p>
+        </div>
+
+        <div class="quiz-box">
+          <div class="quiz-meta">
+            <span id="quizCounter" class="pill">문제 1 / 4</span>
+            <span id="quizScore" class="score-badge">점수: 0점</span>
+          </div>
+          <div class="quiz-content">
+            <div class="quiz-img-wrap">
+              <img id="quizImage" src="./assets/captures/frame_04.0s.jpg" alt="전개도 퀴즈 이미지" />
+            </div>
+            <div class="quiz-right">
+              <h3 id="quizQuestion">이 전개도의 끈을 잡아당기면 어떤 입체도형이 될까요?</h3>
+              <div id="quizOptions" class="quiz-options"></div>
+              <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+              <div class="quiz-actions">
+                <button id="quizNextBtn" type="button" class="btn btn-primary" hidden>다음 문제 →</button>
+                <button id="quizRestartBtn" type="button" class="btn btn-secondary" hidden>다시 풀기</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transcript & Questions -->
+    <section class="section">
+      <div class="container two-col">
+        <div class="info-box">
+          <h2>7. 아이와 함께하는 질문 가이드</h2>
+          <ul class="question-list">
+            <li><strong>예측하기:</strong> "이 종이의 끈을 당기면 뾰족한 뿔이 될까, 네모난 상자가 될까?"</li>
+            <li><strong>비교하기:</strong> "육각기둥과 육각뿔은 바닥 모양이 같은데, 왜 위쪽 모양이 다를까?"</li>
+            <li><strong>세어보기:</strong> "다시 평평하게 펼쳐서 면이 모두 몇 개인지 손가락으로 짚어보자!"</li>
+            <li><strong>찾아보기:</strong> "방금 만든 원기둥이나 직육면체와 똑같이 생긴 물건이 우리 집에도 있을까?"</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h2>8. 영상 나레이션 원문</h2>
+          <blockquote class="transcript-quote">
+            "아이한테 도형 알려줄 때 이거 정말 신기하더라고요. 평면이랑 입체의 차이를 아무리 설명해도 아이들은 이해하기 어렵잖아요.
+            그런데 이건 평평한 종이를 살짝 잡아당기면 순식간에 입체도형으로 변하는 교구입니다. 눈앞에서 도형이 펼쳐지고 모양이 바뀌니까
+            아이도 신기한지 계속 만져보더라고요. 단순히 보고 외우는 게 아니라 직접 움직이면서 도형의 구조를 이해할 수 있고,
+            놀이처럼 즐기다 보니 공간 감각까지 자연스럽게 키울 수 있겠더라고요."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>입체도형 DIY 교구 설명서 웹 가이드 · Vanilla JS 제작</p>
+      <p><a href="./입체도형_DIY_교구_설명서.pdf" download>PDF 버전 다운로드</a></p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="shapeModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">✕</button>
+      <div class="modal-body">
+        <div class="modal-header">
+          <span id="modalCategory" class="pill">도형</span>
+          <h3 id="modalTitle">도형 이름</h3>
+        </div>
+        <div class="modal-stage-tabs" id="modalStageTabs"></div>
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <p id="modalCaption" class="modal-caption"></p>
+        <ul id="modalDetails" class="modal-details"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+  <script src="./maker.js" defer></script>
+</body>
+</html>
